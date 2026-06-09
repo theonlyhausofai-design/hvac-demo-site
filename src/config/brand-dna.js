@@ -124,9 +124,9 @@ export const brandDNA = {
     "Dunwoody", "Duluth", "Lawrenceville", "Peachtree City", "Conyers"
   ],
   trust_badges: [
-    { filename: "nate-certified.svg", alt: "NATE Certified" },
+    { filename: "nate-certified.png", alt: "NATE Certified" },
     { filename: "bbb-accredited.svg", alt: "BBB A+ Accredited" },
-    { filename: "carrier-dealer.svg", alt: "Carrier Factory Authorized" },
+    { filename: "carrier-dealer.png", alt: "Carrier Factory Authorized" },
     { filename: "energy-star.svg", alt: "ENERGY STAR Partner" },
   ],
   press_logos: [],
