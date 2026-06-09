@@ -1,0 +1,8 @@
+{
+  "stepCount": 3,
+  "steps": [
+    {"n": 1, "title": "Call Us", "body": "Call or schedule online. We answer 24/7 and will have a technician assigned to your job within minutes."},
+    {"n": 2, "title": "We Diagnose", "body": "Our NATE-certified technician arrives on time, inspects your system, and gives you an honest diagnosis with upfront pricing. No surprises."},
+    {"n": 3, "title": "We Fix It", "body": "We complete the repair or installation, clean up, and make sure you are 100% satisfied before we leave. Guaranteed."}
+  ]
+}

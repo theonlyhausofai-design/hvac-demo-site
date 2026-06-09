@@ -1,0 +1,12 @@
+{
+  "signals": [
+    {"name": "Google Reviews", "priority": 1, "display": "aggregate rating + count above fold", "issuerUrl": "https://google.com"},
+    {"name": "NATE Certification", "priority": 2, "display": "badge in trust strip + about page", "issuerUrl": "https://natex.org"},
+    {"name": "BBB A+ Rating", "priority": 3, "display": "badge in trust strip", "issuerUrl": "https://bbb.org"},
+    {"name": "EPA Section 608", "priority": 4, "display": "mentioned in credentials", "issuerUrl": "https://epa.gov"},
+    {"name": "Manufacturer Partnership", "priority": 5, "display": "Carrier/Trane/Lennox badge", "issuerUrl": null}
+  ],
+  "trustStripCount": 4,
+  "minimumReviewCount": 50,
+  "minimumRating": 4.5
+}

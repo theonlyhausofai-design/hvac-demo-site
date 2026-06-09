@@ -1,0 +1,18 @@
+{
+  "pages": [
+    {"id": "home", "label": "Home", "path": "/", "tier": "root"},
+    {"id": "about", "label": "About Us", "path": "/about", "tier": "core"},
+    {"id": "contact", "label": "Contact", "path": "/contact", "tier": "core"},
+    {"id": "reviews", "label": "Reviews", "path": "/reviews", "tier": "core"},
+    {"id": "faq", "label": "FAQ", "path": "/faq", "tier": "core"},
+    {"id": "services", "label": "Services", "path": "/services", "tier": "pillar", "hasSilos": "service"},
+    {"id": "service-areas", "label": "Service Areas", "path": "/service-areas", "tier": "pillar", "hasSilos": "city"},
+    {"id": "financing", "label": "Financing", "path": "/financing", "tier": "pillar"},
+    {"id": "blog", "label": "Blog", "path": "/blog", "tier": "pillar"}
+  ],
+  "perServicePageTemplate": {"path": "/services/{slug}", "titlePattern": "{serviceName} | {companyName}"},
+  "perAreaPageTemplate": {"path": "/service-areas/{slug}", "titlePattern": "HVAC Services in {cityName} | {companyName}"},
+  "aliasPages": [
+    {"id": "emergency", "label": "Emergency HVAC", "fallbackUrl": "/services", "tier": "pillar"}
+  ]
+}

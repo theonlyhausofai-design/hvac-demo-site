@@ -1,0 +1,12 @@
+{
+  "defaultMood": "professional-trustworthy",
+  "lighting": "warm natural, golden hour feel, indoor comfort",
+  "subject": "uniformed HVAC technician or comfortable family at home",
+  "colorAccent": "navy and orange tones",
+  "avoid": "stock photo feel, posed shots, dark/moody lighting",
+  "moods": {
+    "emergency": {"lighting": "bright, urgent", "subject": "technician responding quickly"},
+    "comfort": {"lighting": "warm, soft", "subject": "family relaxing at home"},
+    "trust": {"lighting": "clean, professional", "subject": "technician with credentials visible"}
+  }
+}

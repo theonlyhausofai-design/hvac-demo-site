@@ -1,0 +1,6 @@
+{
+  "namingConvention": "{category}-{descriptor}-{index}.{ext}",
+  "categories": ["hero", "team", "equipment", "work", "badges", "icons"],
+  "formats": {"photos": "webp preferred, jpg fallback", "badges": "svg preferred, png fallback", "icons": "svg"},
+  "publicPaths": {"photos": "/photos/", "badges": "/badges/", "work": "/work/", "team": "/team/", "icons": "/icons/"}
+}

@@ -1,0 +1,7 @@
+{
+  "preferred": ["comfort", "reliable", "honest", "upfront", "same-day", "emergency", "certified", "licensed", "insured", "guaranteed", "trusted", "family-owned", "local"],
+  "avoided": ["leverage", "synergize", "robust", "seamless", "cutting-edge", "game-changer", "revolutionary", "disrupt", "paradigm", "innovative"],
+  "endCustomerTerms": ["homeowner", "your home", "your family", "your comfort", "peace of mind"],
+  "emergencyTerms": ["AC broke", "no heat", "emergency repair", "same-day service", "24/7"],
+  "trustTerms": ["upfront pricing", "no hidden fees", "satisfaction guaranteed", "licensed and insured", "NATE certified"]
+}

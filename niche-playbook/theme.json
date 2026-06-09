@@ -1,0 +1,8 @@
+{
+  "mode": "light",
+  "darkModeSupport": false,
+  "colorSystem": "navy-orange",
+  "backgroundPrimary": "#F8FAFC",
+  "backgroundSecondary": "#FFFFFF",
+  "sectionAlternation": "white-neutral"
+}

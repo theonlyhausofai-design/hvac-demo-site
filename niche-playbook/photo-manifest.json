@@ -1,0 +1,9 @@
+{
+  "categories": [
+    {"name": "hero", "count": 2, "description": "technician in uniform or family comfort scene", "lighting": "warm natural"},
+    {"name": "team", "count": 4, "description": "individual technician headshots plus group photo", "lighting": "professional studio or on-site"},
+    {"name": "equipment", "count": 3, "description": "HVAC units, tools, branded truck", "lighting": "clean product-style"},
+    {"name": "work", "count": 6, "description": "completed installations, before/after, on-site work", "lighting": "natural on-site"},
+    {"name": "badges", "count": 5, "description": "NATE, BBB, EPA, manufacturer logos", "format": "SVG or PNG transparent"}
+  ]
+}
